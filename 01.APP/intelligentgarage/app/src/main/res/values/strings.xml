@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">智能车库</string>
+    <string name="debug">调试</string>
+    <string name="history">出库日志</string>
+    <string name="setting">设置</string>
+
+
+</resources>
